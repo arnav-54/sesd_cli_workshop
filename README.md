@@ -12,8 +12,8 @@ A fully functional CLI tool built with **Node.js** and **TypeScript** using **Ob
 
 ```bash
 # Clone the repository
-git clone https://github.com/Magnus1X/MyCommand.git
-cd MyCommand
+git clone https://github.com/arnav-54/sesd_cli_workshop.git
+cd sesd_cli_workshop
 
 # Install dependencies
 npm install
@@ -43,8 +43,8 @@ node dist/cli.js <command>
 ## Example Usage
 
 ```bash
-node dist/cli.js greet Magnus
-# Hello Magnus
+node dist/cli.js greet Arnav
+# Hello Arnav
 
 node dist/cli.js add 10 5
 # 15
